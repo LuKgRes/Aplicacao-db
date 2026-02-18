@@ -19,7 +19,7 @@
                 <GradientStop Color="#FF80E6F3" Offset="0.057"/>
             </LinearGradientBrush>
         </Canvas.Background>
-        <Button x:Name="Btn_Entrar" Content="ADENTRAR" Height="38" Width="122" FontSize="16" HorizontalAlignment="Center" Canvas.Left="339" Canvas.Top="316" VerticalAlignment="Top" FontWeight="Bold" Click="Button_Click" Background="#FF40BFF5" Foreground="#FFFFFBFB"/>
+        <Button x:Name="Btn_Entrar" Content="ENTRAR" Height="38" Width="122" FontSize="16" HorizontalAlignment="Center" Canvas.Left="339" Canvas.Top="316" VerticalAlignment="Top" FontWeight="Bold" Click="Button_Click" Background="#FF40BFF5" Foreground="#FFFFFBFB"/>
         <TextBox x:Name="Txtb_Senha" TextWrapping="Wrap" Width="186" Height="51" FontSize="24" RenderTransformOrigin="0.5,0.5" HorizontalAlignment="Center" Canvas.Left="307" Canvas.Top="240" TextChanged="Txtb_Senha_TextChanged" VerticalAlignment="Top">
             <TextBox.RenderTransform>
                 <TransformGroup>
