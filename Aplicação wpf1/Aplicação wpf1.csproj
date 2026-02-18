@@ -1,0 +1,22 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net9.0-windows</TargetFramework>
+    <RootNamespace>Aplicação_wpf1</RootNamespace>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Remove="9580dd2fb171a946c35591f5701abd4c4c85a83e_2_1024x682.jpeg" />
+    <None Remove="WhatsApp Image 2025-11-25 at 20.30.36.jpeg" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Resource Include="9580dd2fb171a946c35591f5701abd4c4c85a83e_2_1024x682.jpeg" />
+    <Resource Include="WhatsApp Image 2025-11-25 at 20.30.36.jpeg" />
+  </ItemGroup>
+
+</Project>
