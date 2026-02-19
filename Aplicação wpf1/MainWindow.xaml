@@ -57,7 +57,7 @@
         </Label>
         <Label Content="DRIVE" Canvas.Left="400" Canvas.Top="33" FontFamily="Franklin Gothic Heavy" FontSize="48" HorizontalAlignment="Center" VerticalAlignment="Top" Foreground="#FF278DEC"/>
         <Rectangle Height="262" Canvas.Left="300" Stroke="Black" Canvas.Top="102" Width="200" HorizontalAlignment="Center" VerticalAlignment="Top"/>
-        <Button Content="Cadastre-se" Canvas.Left="359" Canvas.Top="380" HorizontalAlignment="Left" VerticalAlignment="Top" FontWeight="Bold" Height="25" Width="82" RenderTransformOrigin="0.292,0.617"/>
+        <Button Content="Cadastre-se" Canvas.Left="359" Canvas.Top="380" HorizontalAlignment="Left" VerticalAlignment="Top" FontWeight="Bold" Height="25" Width="82" RenderTransformOrigin="0.292,0.617" Click="Button_Click_1"/>
 
     </Canvas>
 </Window>

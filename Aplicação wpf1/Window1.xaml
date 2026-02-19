@@ -13,7 +13,6 @@
                 <GradientStop Color="White" Offset="1"/>
             </LinearGradientBrush>
         </Grid.Background>
-        <Label Content="LOGIN REALIZADO COM SUCESSO" HorizontalAlignment="Center" Margin="0,56,0,0" VerticalAlignment="Top" FontFamily="Franklin Gothic Heavy" FontSize="48"/>
-
+        <Label Content="LOGIN REALIZADO COM SUCESSO" HorizontalAlignment="Left" Margin="25,181,0,0" VerticalAlignment="Top" FontFamily="Franklin Gothic Heavy" FontSize="48"/>
     </Grid>
 </Window>

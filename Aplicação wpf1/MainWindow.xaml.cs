@@ -74,10 +74,16 @@ namespace Aplicação_wpf1
             MessageBox.Show("Login realizado com sucesso!");
             tentativas = 0;
 
-            Window1 login  =  new Window1();
+            Window1 login = new Window1();
             login.Show();
-            this.Close();
+            //Não da para usar esse (this.close), porque se a tela principal fechar a aplicaçao inteira nao roda.
+            //this.Close();
         }
-        
+
+        private void Button_Click_1(object sender, RoutedEventArgs e)
+        {
+            Cadastro cadastro = new Cadastro();
+            cadastro.Show();
+        }
     }
 }   
