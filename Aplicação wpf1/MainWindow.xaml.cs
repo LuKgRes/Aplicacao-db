@@ -19,7 +19,7 @@ namespace Aplicação_wpf1
         int tentativas = 0;
         public MainWindow()
         {
-            InitializeComponent();
+          
 
         }
 
