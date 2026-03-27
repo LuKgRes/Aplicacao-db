@@ -25,5 +25,10 @@ namespace Aplicação_wpf1
 
             Window1 window1 = new Window1();
         }
+
+        private void Button_Click(object sender, RoutedEventArgs e)
+        {
+           
+        }
     }
 }

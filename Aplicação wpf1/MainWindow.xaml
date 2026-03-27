@@ -19,7 +19,7 @@
                 <GradientStop Color="#FF80E6F3" Offset="0.057"/>
             </LinearGradientBrush>
         </Canvas.Background>
-        <Button x:Name="Btn_Entrar" Content="ADENTRAR" Height="38" Width="122" FontSize="16" HorizontalAlignment="Center" Canvas.Left="339" Canvas.Top="316" VerticalAlignment="Top" FontWeight="Bold" Click="Button_Click" Background="#FF40BFF5" Foreground="#FFFFFBFB"/>
+        <Button x:Name="Btn_Entrar" Content="ENTRAR" Height="38" Width="122" FontSize="16" HorizontalAlignment="Center" Canvas.Left="339" Canvas.Top="316" VerticalAlignment="Top" FontWeight="Bold" Click="Button_Click" Background="#FF40BFF5" Foreground="#FFFFFBFB"/>
         <TextBox x:Name="Txtb_Senha" TextWrapping="Wrap" Width="186" Height="51" FontSize="24" RenderTransformOrigin="0.5,0.5" HorizontalAlignment="Center" Canvas.Left="307" Canvas.Top="240" TextChanged="Txtb_Senha_TextChanged" VerticalAlignment="Top">
             <TextBox.RenderTransform>
                 <TransformGroup>
@@ -57,7 +57,7 @@
         </Label>
         <Label Content="DRIVE" Canvas.Left="400" Canvas.Top="33" FontFamily="Franklin Gothic Heavy" FontSize="48" HorizontalAlignment="Center" VerticalAlignment="Top" Foreground="#FF278DEC"/>
         <Rectangle Height="262" Canvas.Left="300" Stroke="Black" Canvas.Top="102" Width="200" HorizontalAlignment="Center" VerticalAlignment="Top"/>
-        <Button Content="Cadastre-se" Canvas.Left="359" Canvas.Top="380" HorizontalAlignment="Left" VerticalAlignment="Top" FontWeight="Bold" Height="25" Width="82" RenderTransformOrigin="0.292,0.617"/>
+        <Button Content="Cadastre-se" Canvas.Left="359" Canvas.Top="380" HorizontalAlignment="Left" VerticalAlignment="Top" FontWeight="Bold" Height="25" Width="82" RenderTransformOrigin="0.292,0.617" Click="Button_Click_1"/>
 
     </Canvas>
 </Window>
